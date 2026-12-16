@@ -1,0 +1,182 @@
+[
+  {
+    "_id": "local_1795539930483",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Racing Red",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Luxury Showroom",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Racing Red Chery E5 (Premium trim), situated in Luxury Showroom. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795539918005-55119868.png",
+    "generatedImagePath": "/ai-generated/launchdrive_94f39efe02.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T17:05:30.482Z"
+  },
+  {
+    "_id": "local_1795522462373",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Forest Road",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Forest Road. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795522452088-67212130.png",
+    "generatedImagePath": "/ai-generated/launchdrive_31740fb616.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T12:14:22.373Z"
+  },
+  {
+    "_id": "local_1795522436034",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Desert Highway",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Desert Highway. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795522425486-909564418.png",
+    "generatedImagePath": "/ai-generated/launchdrive_42927b9cce.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T12:13:56.034Z"
+  },
+  {
+    "_id": "local_1795520914596",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Snowy Mountains",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Snowy Mountains. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795520904223-812192075.png",
+    "generatedImagePath": "/ai-generated/launchdrive_fabdb63b27.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:48:34.596Z"
+  },
+  {
+    "_id": "local_1795520631036",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Modern City",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "wet asphalt reflections, glass skyscraper towers, volumetric evening lights, commercial car photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Modern City. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, wet asphalt reflections, glass skyscraper towers, volumetric evening lights, commercial car photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795520621357-490681051.png",
+    "generatedImagePath": "/ai-generated/launchdrive_085cc8bcd0.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:43:51.035Z"
+  },
+  {
+    "_id": "local_1795519375769",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Racing Red",
+    "trimLevel": "Sport",
+    "backgroundEnvironment": "Snowy Mountains",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic alpine peaks, volumetric morning sun flare, photorealistic car advertisement",
+    "finalPrompt": "A professional automotive marketing visual of a Racing Red Chery E5 (Sport trim), situated in Snowy Mountains. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic alpine peaks, volumetric morning sun flare, photorealistic car advertisement",
+    "originalImagePath": "/uploads/vehicle-base-1795519362179-719094640.jpg",
+    "generatedImagePath": "/ai-generated/launchdrive_44a3d99a4b.png",
+    "generationParameters": {
+      "strength": 0.55,
+      "guidanceScale": 2,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:22:55.769Z"
+  },
+  {
+    "_id": "local_1795519299808",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Modern City",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Modern City. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795519288471-639066722.png",
+    "generatedImagePath": "/ai-generated/launchdrive_1168489ea2.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:21:39.808Z"
+  },
+  {
+    "_id": "local_1795519274803",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Snowy Mountains",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Snowy Mountains. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795519262805-90205836.png",
+    "generatedImagePath": "/ai-generated/launchdrive_0212d0a9f9.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:21:14.803Z"
+  },
+  {
+    "_id": "local_1795519091122",
+    "vehicleModel": "SUV",
+    "vehicleColour": "Metallic Silver",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Snowy Mountains",
+    "campaignStyle": "Luxury",
+    "customPrompt": "dramatic alpine rim lighting, realistic reflections, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Metallic Silver SUV (Premium trim), situated in Snowy Mountains. Luxury commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement, dramatic alpine rim lighting, realistic reflections, 8k resolution",
+    "originalImagePath": "/uploads/vehicle-base-1795519079618-514552784.png",
+    "generatedImagePath": "/ai-generated/launchdrive_5dd2ed1f07.png",
+    "generationParameters": {
+      "strength": 0.46,
+      "guidanceScale": 1,
+      "inferenceSteps": 6
+    },
+    "createdAt": "2026-11-24T11:18:11.122Z"
+  },
+  {
+    "_id": "campaign_init_chery_e5",
+    "vehicleModel": "Chery E5",
+    "vehicleColour": "Pearl White",
+    "trimLevel": "Premium",
+    "backgroundEnvironment": "Snowy Mountains",
+    "campaignStyle": "Cinematic",
+    "customPrompt": "dramatic rim lighting, realistic reflections on glossy paint, commercial automotive photography, 8k resolution",
+    "finalPrompt": "A professional automotive marketing visual of a Pearl White Chery E5 (Premium trim), situated in Snowy Mountains. Cinematic commercial campaign aesthetic, premium automotive photography, studio rim lighting, realistic reflection on glossy car paint, crisp wheel details, high-end vehicle advertisement",
+    "originalImagePath": "/uploads/sample-white-suv.jpg",
+    "generatedImagePath": "/ai-generated/test_output.png",
+    "generationParameters": {
+      "strength": 0.65,
+      "guidanceScale": 7.5,
+      "inferenceSteps": 2
+    },
+    "createdAt": "2026-11-24T10:15:05.000Z"
+  }
+]
